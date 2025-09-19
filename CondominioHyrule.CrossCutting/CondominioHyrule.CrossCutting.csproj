@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DotNetEnv" Version="3.1.1" />
+    <PackageReference Include="MediatR" Version="13.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.9" />
+    <PackageReference Include="Npgsql" Version="9.0.3" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CondominioHyrule.UtilLibrary\CondominioHyrule.UtilLibrary.csproj" />
+    <ProjectReference Include="..\CondominioHyrule.Application\CondominioHyrule.Application.csproj" />
+    <ProjectReference Include="..\CondominioHyrule.Domain\CondominioHyrule.Domain.csproj" />
+    <ProjectReference Include="..\CondominioHyrule.Infrastructure\CondominioHyrule.Infrastructure.csproj" />
+    
+  </ItemGroup>
+
+</Project>

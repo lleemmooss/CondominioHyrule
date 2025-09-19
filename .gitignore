@@ -1,0 +1,43 @@
+# Build / bin / obj
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Arquivos de log
+*.log
+
+# Pacotes NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Ambiente local
+.env
+
+# Publicação / deploy
+*.publishsettings
+*.pubxml
+*.publishproj
+
+# TestResults
+[Tt]est[Rr]esult*/
+*.trx
+
+# EF Migrations (não ignorar pastas Migration)
+# Se você quiser ignorar apenas arquivos temporários do EF, pode adicionar:
+**/Migrations/**/Designer.cs

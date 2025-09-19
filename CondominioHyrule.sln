@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.API", "CondominioHyrule.API\CondominioHyrule.API.csproj", "{AA931F7A-1110-4445-B462-146AB3381DA4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.Application", "CondominioHyrule.Application\CondominioHyrule.Application.csproj", "{EEFFDB6E-A7BB-4B60-96A2-147B3FD31CEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.CrossCutting", "CondominioHyrule.CrossCutting\CondominioHyrule.CrossCutting.csproj", "{42C9B8C2-2802-45B4-8612-DB3112621455}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.Domain", "CondominioHyrule.Domain\CondominioHyrule.Domain.csproj", "{59151DDA-308B-460E-8E94-B7FD7ACC596F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.Infrastructure", "CondominioHyrule.Infrastructure\CondominioHyrule.Infrastructure.csproj", "{AC18AC53-C916-4B58-ADA2-8EF6E9EC9D53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CondominioHyrule.UtilLibrary", "CondominioHyrule.UtilLibrary\CondominioHyrule.UtilLibrary.csproj", "{30DBECA5-35FE-4F2F-BE68-D57248594BEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA931F7A-1110-4445-B462-146AB3381DA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA931F7A-1110-4445-B462-146AB3381DA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA931F7A-1110-4445-B462-146AB3381DA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA931F7A-1110-4445-B462-146AB3381DA4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEFFDB6E-A7BB-4B60-96A2-147B3FD31CEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEFFDB6E-A7BB-4B60-96A2-147B3FD31CEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEFFDB6E-A7BB-4B60-96A2-147B3FD31CEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEFFDB6E-A7BB-4B60-96A2-147B3FD31CEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42C9B8C2-2802-45B4-8612-DB3112621455}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42C9B8C2-2802-45B4-8612-DB3112621455}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42C9B8C2-2802-45B4-8612-DB3112621455}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42C9B8C2-2802-45B4-8612-DB3112621455}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59151DDA-308B-460E-8E94-B7FD7ACC596F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59151DDA-308B-460E-8E94-B7FD7ACC596F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59151DDA-308B-460E-8E94-B7FD7ACC596F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59151DDA-308B-460E-8E94-B7FD7ACC596F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC18AC53-C916-4B58-ADA2-8EF6E9EC9D53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC18AC53-C916-4B58-ADA2-8EF6E9EC9D53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC18AC53-C916-4B58-ADA2-8EF6E9EC9D53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC18AC53-C916-4B58-ADA2-8EF6E9EC9D53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30DBECA5-35FE-4F2F-BE68-D57248594BEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30DBECA5-35FE-4F2F-BE68-D57248594BEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30DBECA5-35FE-4F2F-BE68-D57248594BEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30DBECA5-35FE-4F2F-BE68-D57248594BEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
